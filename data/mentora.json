@@ -1,0 +1,2749 @@
+{
+  "users": [
+    {
+      "id": "local-development-user",
+      "name": "Local learner",
+      "email": "local@mentora.invalid",
+      "passwordHash": "local-development",
+      "createdAt": "2026-12-08T16:24:07.502Z"
+    }
+  ],
+  "sessions": [
+    {
+      "id": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "ownerId": "local-development-user",
+      "subject": "General Study",
+      "startedAt": "2026-12-08T16:26:44.549Z"
+    }
+  ],
+  "syllabi": [],
+  "library": [],
+  "folders": [],
+  "activityEvents": [
+    {
+      "id": "26e4e423-4574-4a04-ada1-2572a0f6f9f6",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.016,
+      "timestamp": "2026-12-08T16:26:49.559Z"
+    },
+    {
+      "id": "69a63b24-9917-4b30-86b2-e95b6ac225fb",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.005,
+      "timestamp": "2026-12-08T16:26:54.561Z"
+    },
+    {
+      "id": "e127e15d-97fa-48a9-97a4-814cf380ace3",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9989433884620667,
+      "timestamp": "2026-12-08T16:26:57.087Z"
+    },
+    {
+      "id": "dc6eed37-893e-4939-b76e-bd1d404b2264",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9981151819229126,
+      "timestamp": "2026-12-08T16:26:59.615Z"
+    },
+    {
+      "id": "97c60148-2b86-4cd0-bf1e-83dbaa3535b8",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9995668530464172,
+      "timestamp": "2026-12-08T16:27:02.088Z"
+    },
+    {
+      "id": "45e2fd23-ae11-4c38-88b0-ebcd910f5865",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0,
+      "timestamp": "2026-12-08T16:27:04.577Z"
+    },
+    {
+      "id": "0282fa35-d596-45ad-97b3-26665ae49471",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "camera_presence",
+      "confidence": 0.82,
+      "timestamp": "2026-12-08T16:27:04.580Z"
+    },
+    {
+      "id": "e57646f0-3215-43b8-8f74-d55cd8f4b8c0",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9971848726272583,
+      "timestamp": "2026-12-08T16:27:04.620Z"
+    },
+    {
+      "id": "8fb229b4-d147-45bd-a3c6-bbb45a092969",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9990718960762024,
+      "timestamp": "2026-12-08T16:27:07.085Z"
+    },
+    {
+      "id": "5284e283-9e74-4ace-99b4-910e2fc72667",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.248,
+      "timestamp": "2026-12-08T16:27:09.560Z"
+    },
+    {
+      "id": "7deeb79d-6b58-451b-b0d6-11f6a2d5cca4",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9999010562896729,
+      "timestamp": "2026-12-08T16:27:09.595Z"
+    },
+    {
+      "id": "746d98eb-8b1d-4bde-bf34-ddc35aeea2fa",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9992093443870544,
+      "timestamp": "2026-12-08T16:27:12.083Z"
+    },
+    {
+      "id": "6ec40710-d401-424e-8160-870613ffb4f2",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.038,
+      "timestamp": "2026-12-08T16:27:14.572Z"
+    },
+    {
+      "id": "e87f6055-854d-400d-a6c5-bd08c8a81dfa",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "camera_presence",
+      "confidence": 0.82,
+      "timestamp": "2026-12-08T16:27:14.575Z"
+    },
+    {
+      "id": "507e029d-d721-4dc5-bd65-7617fee3c083",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9992973804473877,
+      "timestamp": "2026-12-08T16:27:14.606Z"
+    },
+    {
+      "id": "777c1275-15b6-4a0c-af45-1115519deff7",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9962432384490967,
+      "timestamp": "2026-12-08T16:27:17.084Z"
+    },
+    {
+      "id": "0e598b09-3487-4745-a152-ac6881be4984",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.06,
+      "timestamp": "2026-12-08T16:27:19.558Z"
+    },
+    {
+      "id": "fce09312-8b9f-473b-bf47-d33919102646",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9934248924255371,
+      "timestamp": "2026-12-08T16:27:19.603Z"
+    },
+    {
+      "id": "d9d09160-2093-43af-bf14-0e0f36ad6f9c",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9983872175216675,
+      "timestamp": "2026-12-08T16:27:22.078Z"
+    },
+    {
+      "id": "f885c13c-6c69-468b-9ceb-350fe6335fca",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.02,
+      "timestamp": "2026-12-08T16:27:24.557Z"
+    },
+    {
+      "id": "2c8dc369-63e6-4088-9ddc-b13dd5659ff1",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "camera_presence",
+      "confidence": 0.82,
+      "timestamp": "2026-12-08T16:27:24.560Z"
+    },
+    {
+      "id": "1900fa9a-273f-4de7-9ce9-addb62b1e689",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_not_detected",
+      "confidence": 0,
+      "timestamp": "2026-12-08T16:27:24.573Z"
+    },
+    {
+      "id": "4919caee-f984-4a41-bed8-1886d176aef3",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9999302625656128,
+      "timestamp": "2026-12-08T16:27:27.084Z"
+    },
+    {
+      "id": "70f2502a-5c44-4b88-afdf-d5c5e740d5a9",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.019,
+      "timestamp": "2026-12-08T16:27:29.557Z"
+    },
+    {
+      "id": "16eed3ab-9dce-45be-86e6-19302961cb7e",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9999769926071167,
+      "timestamp": "2026-12-08T16:27:29.590Z"
+    },
+    {
+      "id": "0cc89ed7-e852-416e-9e79-e4ec3d840651",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9944065809249878,
+      "timestamp": "2026-12-08T16:27:32.083Z"
+    },
+    {
+      "id": "a7439d12-0cb6-4a87-888a-472eee0b43db",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.055,
+      "timestamp": "2026-12-08T16:27:34.559Z"
+    },
+    {
+      "id": "43ff8c46-13df-4b6f-8c7e-7c0e897ec9da",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "camera_presence",
+      "confidence": 0.82,
+      "timestamp": "2026-12-08T16:27:34.564Z"
+    },
+    {
+      "id": "cae4c8cd-3bb3-4bcb-a697-2bbf947240a5",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9927791953086853,
+      "timestamp": "2026-12-08T16:27:34.599Z"
+    },
+    {
+      "id": "b206633a-b816-4e52-af64-87b4529f7ec1",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9984972476959229,
+      "timestamp": "2026-12-08T16:27:37.080Z"
+    },
+    {
+      "id": "0abf5157-f0f2-47d0-aeab-19382b9a1aeb",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.202,
+      "timestamp": "2026-12-08T16:27:39.563Z"
+    },
+    {
+      "id": "09c787c0-9d43-4ed7-a26f-0b4c35223e5d",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9973706603050232,
+      "timestamp": "2026-12-08T16:27:39.601Z"
+    },
+    {
+      "id": "a26b6cf4-5ad8-44d1-922a-7513790cdd6d",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9900249242782593,
+      "timestamp": "2026-12-08T16:27:42.077Z"
+    },
+    {
+      "id": "3438426c-d287-46a9-a49f-04dd345669aa",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.012,
+      "timestamp": "2026-12-08T16:27:44.802Z"
+    },
+    {
+      "id": "17c90409-1764-4fb8-9464-aea8e2d2bd1f",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "camera_presence",
+      "confidence": 0.82,
+      "timestamp": "2026-12-08T16:27:44.806Z"
+    },
+    {
+      "id": "85500ff3-2be6-46c6-9fee-394d60e1af32",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9999822378158569,
+      "timestamp": "2026-12-08T16:27:46.805Z"
+    },
+    {
+      "id": "353d56bf-821f-45d7-b10a-fabf358f5f3b",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9982789754867554,
+      "timestamp": "2026-12-08T16:27:49.798Z"
+    },
+    {
+      "id": "f2cd30c5-d890-4b59-b188-dc6e3f9d165e",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.016,
+      "timestamp": "2026-12-08T16:27:49.800Z"
+    },
+    {
+      "id": "468f8fdb-df4e-4b3d-a485-d01bffe6cc23",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9788820147514343,
+      "timestamp": "2026-12-08T16:27:51.810Z"
+    },
+    {
+      "id": "cb4646fd-42c1-440d-9473-a62bccfd5aa2",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "away_from_window",
+      "confidence": 0.72,
+      "timestamp": "2026-12-08T16:27:51.813Z"
+    },
+    {
+      "id": "3c8b8d57-87b1-4bf5-86a5-6a0d70a16d33",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.99989914894104,
+      "timestamp": "2026-12-08T16:27:54.796Z"
+    },
+    {
+      "id": "6efdd094-9e62-4a2b-ab94-ba3a27a9c7df",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.012,
+      "timestamp": "2026-12-08T16:27:54.799Z"
+    },
+    {
+      "id": "bbe7bdcd-efbe-41fc-ad13-f118027fd49a",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "camera_presence",
+      "confidence": 0.82,
+      "timestamp": "2026-12-08T16:27:54.802Z"
+    },
+    {
+      "id": "13904a44-6112-4338-b5aa-dc76bd136060",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.999944806098938,
+      "timestamp": "2026-12-08T16:27:56.859Z"
+    },
+    {
+      "id": "190e5d12-9e74-46ce-993d-d8b957aa214c",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9997971057891846,
+      "timestamp": "2026-12-08T16:27:59.806Z"
+    },
+    {
+      "id": "6f994211-fc3d-4bbb-9fdb-a1ee83c90198",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.021,
+      "timestamp": "2026-12-08T16:27:59.807Z"
+    },
+    {
+      "id": "9f33c88d-95dc-455c-9237-ede71664bfb1",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9997394680976868,
+      "timestamp": "2026-12-08T16:28:01.801Z"
+    },
+    {
+      "id": "eebdddae-4a3a-47da-b617-4d3fa39223f0",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9994226694107056,
+      "timestamp": "2026-12-08T16:28:04.805Z"
+    },
+    {
+      "id": "2faf80f7-d93b-48ea-8e8a-cc2159baec1a",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.028,
+      "timestamp": "2026-12-08T16:28:04.808Z"
+    },
+    {
+      "id": "21a6d1a6-adb3-45d2-a28d-e789f0063ea3",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "camera_presence",
+      "confidence": 0.82,
+      "timestamp": "2026-12-08T16:28:04.811Z"
+    },
+    {
+      "id": "d3a52205-6dbb-40b4-918b-ada9ec1fbbee",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9984644651412964,
+      "timestamp": "2026-12-08T16:28:06.801Z"
+    },
+    {
+      "id": "f1a4431a-0da5-461a-87d2-c70a5043186e",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9837401509284973,
+      "timestamp": "2026-12-08T16:28:09.806Z"
+    },
+    {
+      "id": "85f4ef43-916f-40df-92cd-12bf506f1412",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.015,
+      "timestamp": "2026-12-08T16:28:11.225Z"
+    },
+    {
+      "id": "74cc3011-cdae-4511-b72d-12242259e62a",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9998824596405029,
+      "timestamp": "2026-12-08T16:28:21.537Z"
+    },
+    {
+      "id": "850204a4-82ff-4358-a4ff-004b19712fb3",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.017,
+      "timestamp": "2026-12-08T16:28:21.610Z"
+    },
+    {
+      "id": "cfcf0f31-fbe4-4cf7-8687-7013343708c7",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "camera_presence",
+      "confidence": 0.82,
+      "timestamp": "2026-12-08T16:28:21.614Z"
+    },
+    {
+      "id": "d6ca8f2f-4035-4166-9566-cfc51442f4b2",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.6884486675262451,
+      "timestamp": "2026-12-08T16:28:22.798Z"
+    },
+    {
+      "id": "8770f06f-d3eb-49ef-9e1d-eb747d3aec5a",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9966205358505249,
+      "timestamp": "2026-12-08T16:28:24.805Z"
+    },
+    {
+      "id": "c714d7dd-bae3-431d-a10f-e6870f73ef59",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.144,
+      "timestamp": "2026-12-08T16:28:24.907Z"
+    },
+    {
+      "id": "da2b63ec-07c1-43e2-ad27-037775f2b2a9",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "camera_presence",
+      "confidence": 0.82,
+      "timestamp": "2026-12-08T16:28:24.910Z"
+    },
+    {
+      "id": "363002e0-e1a4-4d37-ae78-a60d840f2bf1",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_not_detected",
+      "confidence": 0,
+      "timestamp": "2026-12-08T16:28:24.940Z"
+    },
+    {
+      "id": "bf84eed3-c669-4678-b256-e3b65689e0af",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_not_detected",
+      "confidence": 0,
+      "timestamp": "2026-12-08T16:28:27.808Z"
+    },
+    {
+      "id": "7275c4d8-9cc5-4e2e-aa08-9cbadb88027a",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.061,
+      "timestamp": "2026-12-08T16:28:29.803Z"
+    },
+    {
+      "id": "1815ac72-5f71-4f89-8821-22d650ff3acd",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_not_detected",
+      "confidence": 0,
+      "timestamp": "2026-12-08T16:28:29.823Z"
+    },
+    {
+      "id": "50a3b537-1ce7-4ce4-89e6-5bc6ec2b1cbb",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_not_detected",
+      "confidence": 0,
+      "timestamp": "2026-12-08T16:28:32.817Z"
+    },
+    {
+      "id": "b7850abf-a1f4-43fa-97bb-43c7c4361330",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.16,
+      "timestamp": "2026-12-08T16:28:34.806Z"
+    },
+    {
+      "id": "30a32f85-7726-42e0-8244-42e44d473a4c",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "camera_presence",
+      "confidence": 0.82,
+      "timestamp": "2026-12-08T16:28:34.810Z"
+    },
+    {
+      "id": "079f4262-ceba-4d99-a133-d29e9833e249",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9830324649810791,
+      "timestamp": "2026-12-08T16:28:36.808Z"
+    },
+    {
+      "id": "9e062195-9d05-46cc-848c-21498b5c3089",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9998297691345215,
+      "timestamp": "2026-12-08T16:28:39.798Z"
+    },
+    {
+      "id": "6ffae5d0-2421-4d21-a499-9e7109fada45",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.02,
+      "timestamp": "2026-12-08T16:28:39.816Z"
+    },
+    {
+      "id": "717cb2f1-8da7-424a-8a00-6216b6828f6a",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9997240900993347,
+      "timestamp": "2026-12-08T16:28:41.801Z"
+    },
+    {
+      "id": "3f2eb9c6-6de2-4823-a812-c4e7def0a810",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9998048543930054,
+      "timestamp": "2026-12-08T16:28:42.097Z"
+    },
+    {
+      "id": "373bf434-0bf0-4108-ba0e-54021b81271c",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.019,
+      "timestamp": "2026-12-08T16:28:44.807Z"
+    },
+    {
+      "id": "e0a9c41b-091b-4d2a-a5c5-8e7a2a806dde",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "camera_presence",
+      "confidence": 0.82,
+      "timestamp": "2026-12-08T16:28:44.810Z"
+    },
+    {
+      "id": "870de0c5-f3b4-4925-99a4-952f89ee42bc",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9995145797729492,
+      "timestamp": "2026-12-08T16:28:46.800Z"
+    },
+    {
+      "id": "df00e75a-213a-465c-93ad-b3ededa0e073",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9999065399169922,
+      "timestamp": "2026-12-08T16:28:49.817Z"
+    },
+    {
+      "id": "7e303200-a782-40ab-a511-9c9c6026ae04",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.699,
+      "timestamp": "2026-12-08T16:28:49.836Z"
+    },
+    {
+      "id": "b99714b6-fd25-42e1-8e45-70622157e2b1",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9941087961196899,
+      "timestamp": "2026-12-08T16:28:51.810Z"
+    },
+    {
+      "id": "875dcb09-ba1b-489a-82ba-e8d0c070ee55",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9971796274185181,
+      "timestamp": "2026-12-08T16:28:54.805Z"
+    },
+    {
+      "id": "54041433-1242-47f9-a35c-b1c213d32a14",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.017,
+      "timestamp": "2026-12-08T16:28:54.813Z"
+    },
+    {
+      "id": "eeceab48-1e98-433d-b343-7ec70ff5c745",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "camera_presence",
+      "confidence": 0.82,
+      "timestamp": "2026-12-08T16:28:54.816Z"
+    },
+    {
+      "id": "38bae9a0-0dea-49e5-9434-6c6067d3f9a9",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9958760142326355,
+      "timestamp": "2026-12-08T16:28:56.803Z"
+    },
+    {
+      "id": "182c9f2b-9e69-48f0-823e-aa66d3899701",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9998843669891357,
+      "timestamp": "2026-12-08T16:28:59.819Z"
+    },
+    {
+      "id": "ded293ee-293e-450a-a190-6585fe743ce5",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.239,
+      "timestamp": "2026-12-08T16:28:59.846Z"
+    },
+    {
+      "id": "cad8143e-2bc3-45fa-894a-28f0ad3b8d91",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9999018907546997,
+      "timestamp": "2026-12-08T16:29:01.801Z"
+    },
+    {
+      "id": "93bb1feb-b0e4-4337-87fe-1a129553ae5c",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9999080896377563,
+      "timestamp": "2026-12-08T16:29:04.804Z"
+    },
+    {
+      "id": "6bd7c5df-6254-4de6-8a81-bbc8ff3dcb24",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.017,
+      "timestamp": "2026-12-08T16:29:04.811Z"
+    },
+    {
+      "id": "f4d13bea-519d-42f4-ba44-b91963ceb53e",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "camera_presence",
+      "confidence": 0.82,
+      "timestamp": "2026-12-08T16:29:04.812Z"
+    },
+    {
+      "id": "1ee13006-f23c-44c6-9f45-7039d9d17475",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9994124174118042,
+      "timestamp": "2026-12-08T16:29:06.805Z"
+    },
+    {
+      "id": "46171286-bedf-4f8a-aa3d-0d99e2c43f8b",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9997915029525757,
+      "timestamp": "2026-12-08T16:29:09.801Z"
+    },
+    {
+      "id": "f9df1248-ac84-4e88-86b6-69e00a931fcb",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.019,
+      "timestamp": "2026-12-08T16:29:09.811Z"
+    },
+    {
+      "id": "cebfb039-3925-4e14-9772-e1a203af2e7f",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9994850158691406,
+      "timestamp": "2026-12-08T16:29:11.801Z"
+    },
+    {
+      "id": "dc006b4c-9c78-405d-b993-18e5dc727b20",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9997338652610779,
+      "timestamp": "2026-12-08T16:29:14.801Z"
+    },
+    {
+      "id": "38b10d77-dfcd-4311-9707-6e605c151eff",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.017,
+      "timestamp": "2026-12-08T16:29:14.827Z"
+    },
+    {
+      "id": "43060ea1-95e0-40bf-97ca-1ed76ab361b6",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "camera_presence",
+      "confidence": 0.82,
+      "timestamp": "2026-12-08T16:29:14.834Z"
+    },
+    {
+      "id": "3f74be44-e73a-4262-9884-750f19f742ab",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9998990297317505,
+      "timestamp": "2026-12-08T16:29:16.814Z"
+    },
+    {
+      "id": "8aaa2509-c382-49ab-9f10-9f73d0989097",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9999227523803711,
+      "timestamp": "2026-12-08T16:29:19.804Z"
+    },
+    {
+      "id": "c3521409-4f8c-4194-ac39-cbd41b8bf02d",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.016,
+      "timestamp": "2026-12-08T16:29:19.818Z"
+    },
+    {
+      "id": "64d0c9b1-92fb-4e41-af06-ac6e917b4619",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9999372959136963,
+      "timestamp": "2026-12-08T16:29:21.803Z"
+    },
+    {
+      "id": "c9a3d039-7a7c-49da-b173-d77bf0ad89f5",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9995089769363403,
+      "timestamp": "2026-12-08T16:29:24.810Z"
+    },
+    {
+      "id": "8567d37a-fc41-4514-8181-54999273001a",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.066,
+      "timestamp": "2026-12-08T16:29:24.816Z"
+    },
+    {
+      "id": "771d6b41-669d-49d1-855c-55d1ec7ef984",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "camera_presence",
+      "confidence": 0.82,
+      "timestamp": "2026-12-08T16:29:24.818Z"
+    },
+    {
+      "id": "e171a990-e757-464e-a2f5-26532ea085d2",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9987647533416748,
+      "timestamp": "2026-12-08T16:29:26.802Z"
+    },
+    {
+      "id": "4bf4e129-01af-4f99-824c-237c8aec6104",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.999902606010437,
+      "timestamp": "2026-12-08T16:29:29.806Z"
+    },
+    {
+      "id": "b12d218d-e1dc-49df-ba5d-278d39a3489d",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.133,
+      "timestamp": "2026-12-08T16:29:29.818Z"
+    },
+    {
+      "id": "cd45bb0c-1bbc-462c-82ef-977951fa847c",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9993506073951721,
+      "timestamp": "2026-12-08T16:29:31.801Z"
+    },
+    {
+      "id": "8772f8c5-e567-4aa9-945d-ba8fd056a389",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9990243911743164,
+      "timestamp": "2026-12-08T16:29:34.802Z"
+    },
+    {
+      "id": "6486474d-d7e5-42a8-b457-4fde9de7d429",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.013,
+      "timestamp": "2026-12-08T16:29:34.812Z"
+    },
+    {
+      "id": "2b173a71-d143-49b7-8050-85a42a4c13e3",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "camera_presence",
+      "confidence": 0.82,
+      "timestamp": "2026-12-08T16:29:34.815Z"
+    },
+    {
+      "id": "73247aa7-8e7c-4e8c-bdd5-0ad423ec5638",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9985373020172119,
+      "timestamp": "2026-12-08T16:29:36.805Z"
+    },
+    {
+      "id": "a700bb2a-4eb3-4bb1-9628-cfe8d759f554",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9993937015533447,
+      "timestamp": "2026-12-08T16:29:39.812Z"
+    },
+    {
+      "id": "e66e03e0-c823-447e-9513-4406fade09be",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.016,
+      "timestamp": "2026-12-08T16:29:39.822Z"
+    },
+    {
+      "id": "e2f0c7d4-0d0a-40dc-8b4f-aa4b45d73ae1",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9987789988517761,
+      "timestamp": "2026-12-08T16:29:53.911Z"
+    },
+    {
+      "id": "35a4e9a8-a7b1-4cd2-9c4a-de665d996989",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.021,
+      "timestamp": "2026-12-08T16:29:54.000Z"
+    },
+    {
+      "id": "31c170ff-efcf-4775-a81c-af112fa57f6b",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "camera_presence",
+      "confidence": 0.82,
+      "timestamp": "2026-12-08T16:29:54.003Z"
+    },
+    {
+      "id": "6b725d2f-3deb-4b1b-bc8c-387ee4348481",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.043,
+      "timestamp": "2026-12-08T16:29:54.815Z"
+    },
+    {
+      "id": "5767f67c-0aa4-421f-9cc7-b616a0f716dc",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "camera_presence",
+      "confidence": 0.82,
+      "timestamp": "2026-12-08T16:29:54.819Z"
+    },
+    {
+      "id": "308e2696-7c44-4ef7-9bf9-28df783a281d",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9997567534446716,
+      "timestamp": "2026-12-08T16:29:55.814Z"
+    },
+    {
+      "id": "81fb6aa4-3649-429d-8e19-28ae629c29ee",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9997069239616394,
+      "timestamp": "2026-12-08T16:29:56.814Z"
+    },
+    {
+      "id": "10729bc4-f6e1-43a2-901e-45f64a8e1cc1",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.999767005443573,
+      "timestamp": "2026-12-08T16:29:59.799Z"
+    },
+    {
+      "id": "ada333d7-df2a-4ec6-945f-d15a9420d41c",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.355,
+      "timestamp": "2026-12-08T16:29:59.951Z"
+    },
+    {
+      "id": "6c547a76-61bd-45db-a603-a60e0462859e",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9991222023963928,
+      "timestamp": "2026-12-08T16:30:01.812Z"
+    },
+    {
+      "id": "b8a81ab2-62f8-4db4-b4c8-53e1547f5c24",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9997637867927551,
+      "timestamp": "2026-12-08T16:30:02.837Z"
+    },
+    {
+      "id": "32df4cf1-c6c6-44c1-a781-713511aeca24",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "returned_to_window",
+      "confidence": 0.9,
+      "timestamp": "2026-12-08T16:30:03.061Z"
+    },
+    {
+      "id": "b4e47c7f-e3a0-4017-ba97-3ac42f76546f",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.018,
+      "timestamp": "2026-12-08T16:30:04.556Z"
+    },
+    {
+      "id": "2516fd26-d829-4e1a-84ab-a5ab95d706c5",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "camera_presence",
+      "confidence": 0.82,
+      "timestamp": "2026-12-08T16:30:04.574Z"
+    },
+    {
+      "id": "74a6a159-4e6a-4a95-bf6c-84550d347de9",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9997175335884094,
+      "timestamp": "2026-12-08T16:30:04.587Z"
+    },
+    {
+      "id": "3336d571-9c14-431b-9d57-3d132c96f432",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9996744394302368,
+      "timestamp": "2026-12-08T16:30:07.082Z"
+    },
+    {
+      "id": "b98c51b8-d2a7-46bd-a4c8-85025c71af9a",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.054,
+      "timestamp": "2026-12-08T16:30:09.560Z"
+    },
+    {
+      "id": "21bc5677-6d2a-4692-8c2b-4261c0507a3b",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.015,
+      "timestamp": "2026-12-08T16:30:14.565Z"
+    },
+    {
+      "id": "79934d77-4df6-49c8-a68e-07fc25c4a837",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "camera_presence",
+      "confidence": 0.82,
+      "timestamp": "2026-12-08T16:30:14.569Z"
+    },
+    {
+      "id": "8c23d674-9265-4565-b474-8f761e735b34",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.017,
+      "timestamp": "2026-12-08T16:30:19.564Z"
+    },
+    {
+      "id": "45cab651-afd6-453b-9bed-7d9071fdcc5c",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.014,
+      "timestamp": "2026-12-08T16:30:24.568Z"
+    },
+    {
+      "id": "1083b099-ece8-4eb7-8f8c-0677ba4d47a8",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "camera_presence",
+      "confidence": 0.82,
+      "timestamp": "2026-12-08T16:30:24.570Z"
+    },
+    {
+      "id": "d3c097cf-6f15-4f01-95cd-b4172cc74089",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.017,
+      "timestamp": "2026-12-08T16:30:29.557Z"
+    },
+    {
+      "id": "fdf4f1dd-c9c9-4243-b0cf-6948a1123f2c",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.115,
+      "timestamp": "2026-12-08T16:30:34.561Z"
+    },
+    {
+      "id": "0a99b8b9-38e0-4bd3-bc59-7d4773c83a5c",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "camera_presence",
+      "confidence": 0.82,
+      "timestamp": "2026-12-08T16:30:34.568Z"
+    },
+    {
+      "id": "af6b4b8d-d0c1-4277-8e5c-61bd3e318c70",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.035,
+      "timestamp": "2026-12-08T16:30:39.557Z"
+    },
+    {
+      "id": "beffb354-3344-49b9-86d4-b84184202b94",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.012,
+      "timestamp": "2026-12-08T16:30:44.800Z"
+    },
+    {
+      "id": "e391ce7a-0b38-4b80-8cd3-0e7eb654b29b",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "camera_presence",
+      "confidence": 0.82,
+      "timestamp": "2026-12-08T16:30:44.804Z"
+    },
+    {
+      "id": "02dee3ed-c2f4-4dff-b9d6-56e922680207",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "away_from_window",
+      "confidence": 0.72,
+      "timestamp": "2026-12-08T16:30:47.806Z"
+    },
+    {
+      "id": "82c36fce-23d9-4b5e-b50f-847ff326f129",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.023,
+      "timestamp": "2026-12-08T16:30:49.798Z"
+    },
+    {
+      "id": "e38f4616-c965-4257-b25b-bda6d83b8345",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.015,
+      "timestamp": "2026-12-08T16:30:54.807Z"
+    },
+    {
+      "id": "76e5184c-8213-4cea-94c1-cff19ac4e4d4",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "camera_presence",
+      "confidence": 0.82,
+      "timestamp": "2026-12-08T16:30:54.809Z"
+    },
+    {
+      "id": "9fc06329-d539-45ef-a048-09fa80214fb6",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "returned_to_window",
+      "confidence": 0.9,
+      "timestamp": "2026-12-08T16:30:54.903Z"
+    },
+    {
+      "id": "a4623f3f-2b72-4bb5-b29a-a920ea2242d2",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.017,
+      "timestamp": "2026-12-08T16:30:59.562Z"
+    },
+    {
+      "id": "4d4f9536-ae10-4e59-a52a-592c030ffdfc",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.017,
+      "timestamp": "2026-12-08T16:31:04.557Z"
+    },
+    {
+      "id": "b4ace07c-3d95-42bd-983e-8b7a0f10b787",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "camera_presence",
+      "confidence": 0.82,
+      "timestamp": "2026-12-08T16:31:04.560Z"
+    },
+    {
+      "id": "83f34c87-0976-404e-b276-019d81a363f7",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.02,
+      "timestamp": "2026-12-08T16:31:09.565Z"
+    },
+    {
+      "id": "6db728b1-3dbb-474d-919c-94da33561924",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.019,
+      "timestamp": "2026-12-08T16:31:14.562Z"
+    },
+    {
+      "id": "8ad19619-a522-4638-890e-532c51f8f266",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "camera_presence",
+      "confidence": 0.82,
+      "timestamp": "2026-12-08T16:31:14.565Z"
+    },
+    {
+      "id": "9625806a-ce34-4268-b489-2c3de24bc8bc",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.018,
+      "timestamp": "2026-12-08T16:31:19.562Z"
+    },
+    {
+      "id": "a81ba32f-89fe-481c-bc3e-df28c6ea5360",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.013,
+      "timestamp": "2026-12-08T16:31:24.807Z"
+    },
+    {
+      "id": "03eba11e-028b-4b14-9a27-50e0e209b083",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "camera_presence",
+      "confidence": 0.82,
+      "timestamp": "2026-12-08T16:31:24.809Z"
+    },
+    {
+      "id": "31c1eff2-64e0-4ed7-9762-ad5040498405",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "returned_to_window",
+      "confidence": 0.9,
+      "timestamp": "2026-12-08T16:31:25.774Z"
+    },
+    {
+      "id": "e6e8c802-b506-46ec-89b9-da17efc98a8d",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.129,
+      "timestamp": "2026-12-08T16:31:29.557Z"
+    },
+    {
+      "id": "04c4cd7c-28ef-4b59-a655-0c7e3f3376f0",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.017,
+      "timestamp": "2026-12-08T16:31:34.578Z"
+    },
+    {
+      "id": "73bb61af-170f-42cf-a01e-833df90155e3",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "camera_presence",
+      "confidence": 0.82,
+      "timestamp": "2026-12-08T16:31:34.582Z"
+    },
+    {
+      "id": "49cd4e84-6336-4ae0-8012-fb72f884f2c6",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9992880821228027,
+      "timestamp": "2026-12-08T16:31:34.620Z"
+    },
+    {
+      "id": "7701918d-1941-471f-9893-80fea13e98f1",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9997850060462952,
+      "timestamp": "2026-12-08T16:31:37.084Z"
+    },
+    {
+      "id": "4bdbe762-a204-4937-a58e-051f439bd61e",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "returned_to_window",
+      "confidence": 0.9,
+      "timestamp": "2026-12-08T16:31:39.679Z"
+    },
+    {
+      "id": "9e68c2f8-5cf7-421c-aa30-ccc4c555bd07",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.042,
+      "timestamp": "2026-12-08T16:31:39.684Z"
+    },
+    {
+      "id": "a1f597cf-d61f-4773-aeb4-00cff5511353",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9998248815536499,
+      "timestamp": "2026-12-08T16:31:39.757Z"
+    },
+    {
+      "id": "bba7a63d-28ae-4be7-9242-d5853d80f029",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "returned_to_window",
+      "confidence": 0.9,
+      "timestamp": "2026-12-08T16:31:42.052Z"
+    },
+    {
+      "id": "ffcee401-9595-4363-a05b-1fc2ab625cf1",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9996885657310486,
+      "timestamp": "2026-12-08T16:31:42.114Z"
+    },
+    {
+      "id": "a6cd71fa-a1e1-43f4-a3ce-a355d5d3e251",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "returned_to_window",
+      "confidence": 0.9,
+      "timestamp": "2026-12-08T16:31:43.925Z"
+    },
+    {
+      "id": "77245664-0146-4833-8c64-e574b37bd1e6",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.023,
+      "timestamp": "2026-12-08T16:31:44.559Z"
+    },
+    {
+      "id": "49e2f854-ca15-4d92-a4fe-b33d297b84c4",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "camera_presence",
+      "confidence": 0.82,
+      "timestamp": "2026-12-08T16:31:44.562Z"
+    },
+    {
+      "id": "24855e0a-ff45-44fd-85be-40447d693c68",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9997032284736633,
+      "timestamp": "2026-12-08T16:31:44.603Z"
+    },
+    {
+      "id": "f75cde06-7af8-44d7-b93f-2e4213287e38",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "returned_to_window",
+      "confidence": 0.9,
+      "timestamp": "2026-12-08T16:31:46.790Z"
+    },
+    {
+      "id": "60cf11fe-76c0-4e44-a957-26f5828fc665",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9998083114624023,
+      "timestamp": "2026-12-08T16:31:47.088Z"
+    },
+    {
+      "id": "cf10b2e8-8367-492a-8f72-290d4fa0fa99",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.033,
+      "timestamp": "2026-12-08T16:31:49.556Z"
+    },
+    {
+      "id": "ff881eb1-ae11-4a3a-9a5c-9488dd695020",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9980974793434143,
+      "timestamp": "2026-12-08T16:31:49.587Z"
+    },
+    {
+      "id": "ddf10701-b17e-4b5c-ae48-e2b069cdcc7c",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "object_detected",
+      "confidence": 0.9277095794677734,
+      "timestamp": "2026-12-08T16:31:49.649Z"
+    },
+    {
+      "id": "6a68c804-472d-4ad2-973a-b2d554ebd838",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9998964071273804,
+      "timestamp": "2026-12-08T16:31:52.084Z"
+    },
+    {
+      "id": "f1b7183e-25a2-4427-b88a-9fda424c4ac8",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.055,
+      "timestamp": "2026-12-08T16:31:54.559Z"
+    },
+    {
+      "id": "a76ab8e9-65c5-41d5-88ef-86a9de172760",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "camera_presence",
+      "confidence": 0.82,
+      "timestamp": "2026-12-08T16:31:54.562Z"
+    },
+    {
+      "id": "f3f20c40-434f-46b9-ba7a-0e82ad2de321",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9997815489768982,
+      "timestamp": "2026-12-08T16:31:54.599Z"
+    },
+    {
+      "id": "4a0b3a13-638e-46c1-a4ea-42bdac6fa071",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9959105253219604,
+      "timestamp": "2026-12-08T16:31:57.081Z"
+    },
+    {
+      "id": "643c82f1-da49-4cfe-9ffc-e526547ef7d7",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.401,
+      "timestamp": "2026-12-08T16:31:59.565Z"
+    },
+    {
+      "id": "d6e84570-dd2a-4317-9d0d-e116a67c2fb2",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9718393087387085,
+      "timestamp": "2026-12-08T16:31:59.597Z"
+    },
+    {
+      "id": "33c13fd9-8c06-4ac5-add3-2e5307e031be",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "object_detected",
+      "confidence": 0.7133187055587769,
+      "timestamp": "2026-12-08T16:31:59.658Z"
+    },
+    {
+      "id": "3fab30f4-cc76-422e-b9ac-53a9d808c1a5",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9986312389373779,
+      "timestamp": "2026-12-08T16:32:02.103Z"
+    },
+    {
+      "id": "1b66f28f-cc14-4b36-895c-20024b3d9495",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.072,
+      "timestamp": "2026-12-08T16:32:04.574Z"
+    },
+    {
+      "id": "3c3dc3a3-d705-4b48-905e-3f6f17dffd2e",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "camera_presence",
+      "confidence": 0.82,
+      "timestamp": "2026-12-08T16:32:04.577Z"
+    },
+    {
+      "id": "2ec1b288-3ee4-423a-b8b8-27cd64f73010",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9991230368614197,
+      "timestamp": "2026-12-08T16:32:04.606Z"
+    },
+    {
+      "id": "f52f363e-511a-4b09-8c1d-c50e02de61bf",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9993564486503601,
+      "timestamp": "2026-12-08T16:32:07.082Z"
+    },
+    {
+      "id": "0c5b837d-bff0-424b-8caf-6be920656f35",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 1,
+      "timestamp": "2026-12-08T16:32:09.560Z"
+    },
+    {
+      "id": "108f96d7-66a7-4924-9264-9eb3e50a026a",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9922054409980774,
+      "timestamp": "2026-12-08T16:32:09.591Z"
+    },
+    {
+      "id": "9d650502-d610-404a-8bc5-a4ff9cb3f34c",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9336091876029968,
+      "timestamp": "2026-12-08T16:32:12.082Z"
+    },
+    {
+      "id": "8469a92a-e8dd-4d3b-b7d2-eb403fa7e13d",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.017,
+      "timestamp": "2026-12-08T16:32:14.557Z"
+    },
+    {
+      "id": "ecf095cf-f46b-409d-9d4d-7eb7b6c06976",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "camera_presence",
+      "confidence": 0.82,
+      "timestamp": "2026-12-08T16:32:14.571Z"
+    },
+    {
+      "id": "a50e74e7-6ed0-4165-be1b-3bc9b4af4f23",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9952314496040344,
+      "timestamp": "2026-12-08T16:32:14.594Z"
+    },
+    {
+      "id": "bbc30663-007c-40ae-a06f-b6f6620b3851",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9995415806770325,
+      "timestamp": "2026-12-08T16:32:17.096Z"
+    },
+    {
+      "id": "10391098-5104-4094-ae0a-dd4aff116477",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.508,
+      "timestamp": "2026-12-08T16:32:19.574Z"
+    },
+    {
+      "id": "a8d43865-7b95-4caa-b804-b76ff8834212",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9987994432449341,
+      "timestamp": "2026-12-08T16:32:19.638Z"
+    },
+    {
+      "id": "83ae1953-1039-4f09-914d-fa12290ee462",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0,
+      "timestamp": "2026-12-09T05:04:04.828Z"
+    },
+    {
+      "id": "f0f88171-bea8-4ee5-af7a-150ce3bc45bd",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_not_detected",
+      "confidence": 0,
+      "timestamp": "2026-12-09T05:04:07.286Z"
+    },
+    {
+      "id": "03d8503a-ce6f-4b6e-aff5-20c4ca6bd965",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.16,
+      "timestamp": "2026-12-09T05:04:09.791Z"
+    },
+    {
+      "id": "8bd4e69e-0096-4e87-b66e-134866f19bd5",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_not_detected",
+      "confidence": 0,
+      "timestamp": "2026-12-09T05:04:09.795Z"
+    },
+    {
+      "id": "5f6b0997-039b-48f2-86f3-063ed3c876e9",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_not_detected",
+      "confidence": 0,
+      "timestamp": "2026-12-09T05:04:12.290Z"
+    },
+    {
+      "id": "37488c2c-38ab-4f1e-9654-36e9297eeb89",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.114,
+      "timestamp": "2026-12-09T05:04:14.781Z"
+    },
+    {
+      "id": "b37d652a-5069-4fd0-9154-c34e49e55d5b",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "camera_presence",
+      "confidence": 0.82,
+      "timestamp": "2026-12-09T05:04:14.786Z"
+    },
+    {
+      "id": "d267bfef-0bd1-4d07-bb7f-6f6365bc1086",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_not_detected",
+      "confidence": 0,
+      "timestamp": "2026-12-09T05:04:14.788Z"
+    },
+    {
+      "id": "e5c2b4fa-e5d8-4f3c-ae5a-30f24cdcfc51",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_not_detected",
+      "confidence": 0,
+      "timestamp": "2026-12-09T05:04:17.281Z"
+    },
+    {
+      "id": "a6f6118b-30e8-4803-a30c-7904299696fe",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.034,
+      "timestamp": "2026-12-09T05:04:19.786Z"
+    },
+    {
+      "id": "2fc72a34-18d6-425e-9009-df83c81a539e",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_not_detected",
+      "confidence": 0,
+      "timestamp": "2026-12-09T05:04:19.790Z"
+    },
+    {
+      "id": "a5afff90-7b06-4503-9124-34f06a0c0450",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_not_detected",
+      "confidence": 0,
+      "timestamp": "2026-12-09T05:04:22.280Z"
+    },
+    {
+      "id": "57dcd314-aa3f-4bef-9a38-0d9acc05312f",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.104,
+      "timestamp": "2026-12-09T05:04:24.780Z"
+    },
+    {
+      "id": "d94c762d-fc01-48c9-99df-8294d0d410d6",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "camera_presence",
+      "confidence": 0.82,
+      "timestamp": "2026-12-09T05:04:24.783Z"
+    },
+    {
+      "id": "d71722f9-35d2-48b0-b969-9a895f5fe8df",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_not_detected",
+      "confidence": 0,
+      "timestamp": "2026-12-09T05:04:24.787Z"
+    },
+    {
+      "id": "16765963-e86d-4e61-8f3e-19ffaabef6de",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_not_detected",
+      "confidence": 0,
+      "timestamp": "2026-12-09T05:04:27.280Z"
+    },
+    {
+      "id": "af7edca1-1a78-423c-a638-ca5ba7e4942b",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.016,
+      "timestamp": "2026-12-09T05:04:29.780Z"
+    },
+    {
+      "id": "9da0e064-b492-4754-8750-1e07bf1a9ec3",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_not_detected",
+      "confidence": 0,
+      "timestamp": "2026-12-09T05:04:29.785Z"
+    },
+    {
+      "id": "3984e17c-956e-428e-a193-3e5d996e07f3",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_not_detected",
+      "confidence": 0,
+      "timestamp": "2026-12-09T05:04:32.281Z"
+    },
+    {
+      "id": "562b8a01-e83e-49c7-9d63-44ed123b989d",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.26,
+      "timestamp": "2026-12-09T05:04:34.805Z"
+    },
+    {
+      "id": "f4b602ac-d258-4c42-bbf8-31ce7c4faa61",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "camera_presence",
+      "confidence": 0.82,
+      "timestamp": "2026-12-09T05:04:34.812Z"
+    },
+    {
+      "id": "6dfb6cfd-d5ae-4b0b-bfd6-dcb4b38dc3e8",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_not_detected",
+      "confidence": 0,
+      "timestamp": "2026-12-09T05:04:34.815Z"
+    },
+    {
+      "id": "b9b0d8be-bbd0-4b9e-b19b-5ebd33352afe",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_not_detected",
+      "confidence": 0,
+      "timestamp": "2026-12-09T05:04:37.285Z"
+    },
+    {
+      "id": "64e27d2d-70cb-472c-a5b2-c9f5b7817229",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.168,
+      "timestamp": "2026-12-09T05:04:39.790Z"
+    },
+    {
+      "id": "c9fb8161-1de5-4c77-a3aa-01d11e0f1947",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_not_detected",
+      "confidence": 0,
+      "timestamp": "2026-12-09T05:04:39.801Z"
+    },
+    {
+      "id": "0d8a0c46-0e4a-495f-893c-cae93447f1fd",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_not_detected",
+      "confidence": 0,
+      "timestamp": "2026-12-09T05:04:42.282Z"
+    },
+    {
+      "id": "5f090582-f934-4427-a041-c8336d739f2f",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.461,
+      "timestamp": "2026-12-09T05:04:44.793Z"
+    },
+    {
+      "id": "9550f8f1-5b6c-4164-a745-630ebcfff65d",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "camera_presence",
+      "confidence": 0.82,
+      "timestamp": "2026-12-09T05:04:44.810Z"
+    },
+    {
+      "id": "4e13b44a-b2b9-4d50-aa5b-f56526650070",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_not_detected",
+      "confidence": 0,
+      "timestamp": "2026-12-09T05:04:44.814Z"
+    },
+    {
+      "id": "e419aadd-22af-419d-b267-c1d5560926f1",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_not_detected",
+      "confidence": 0,
+      "timestamp": "2026-12-09T05:04:47.283Z"
+    },
+    {
+      "id": "0a684116-60b2-4d11-a939-a503fe2ec6a4",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.017,
+      "timestamp": "2026-12-09T05:04:49.796Z"
+    },
+    {
+      "id": "85765fad-2be3-42ec-ad0a-a80cb2a1bfaf",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_not_detected",
+      "confidence": 0,
+      "timestamp": "2026-12-09T05:04:49.801Z"
+    },
+    {
+      "id": "15a13bcb-bcd3-4f68-8d82-8822b041dec7",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_not_detected",
+      "confidence": 0,
+      "timestamp": "2026-12-09T05:04:53.392Z"
+    },
+    {
+      "id": "5b7db37b-3239-448e-9408-fbe6f5ea99c7",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.049,
+      "timestamp": "2026-12-09T05:04:54.788Z"
+    },
+    {
+      "id": "d35280ac-109f-4c3e-b4ad-b0f2d74b9615",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_not_detected",
+      "confidence": 0,
+      "timestamp": "2026-12-09T05:04:54.800Z"
+    },
+    {
+      "id": "01326798-13a3-47a2-b1b7-b7e17cf870da",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "camera_presence",
+      "confidence": 0.82,
+      "timestamp": "2026-12-09T05:04:54.802Z"
+    },
+    {
+      "id": "d0f09328-17ea-4dcd-9a3f-875e23f9b42e",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_not_detected",
+      "confidence": 0,
+      "timestamp": "2026-12-09T05:04:57.283Z"
+    },
+    {
+      "id": "b87fcab1-981a-4079-91e5-3ff23a9a5cb2",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.22,
+      "timestamp": "2026-12-09T05:04:59.800Z"
+    },
+    {
+      "id": "c067c7fd-310b-4bff-bca8-5ac06477f07f",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.211,
+      "timestamp": "2026-12-09T05:05:04.779Z"
+    },
+    {
+      "id": "a08b5fa2-4540-4217-8579-b8eb6d0a4173",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.133,
+      "timestamp": "2026-12-09T05:05:09.783Z"
+    },
+    {
+      "id": "449df710-5f5c-4aac-944a-df82641428f5",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.303,
+      "timestamp": "2026-12-09T05:05:14.782Z"
+    },
+    {
+      "id": "ae317183-6206-4519-b39c-3150f4aeb84f",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.15,
+      "timestamp": "2026-12-09T05:05:19.820Z"
+    },
+    {
+      "id": "4f75839c-66de-4b6b-80fd-36ed6755c744",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.039,
+      "timestamp": "2026-12-09T05:05:24.789Z"
+    },
+    {
+      "id": "b757db11-05ea-47fa-98bc-0ecf562a948e",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.049,
+      "timestamp": "2026-12-09T05:05:29.789Z"
+    },
+    {
+      "id": "f2d29412-7a66-48bd-ad4c-93de80afe224",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.135,
+      "timestamp": "2026-12-09T05:05:34.790Z"
+    },
+    {
+      "id": "607736ca-e3b5-4f4f-9f93-be849a693863",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.018,
+      "timestamp": "2026-12-09T05:05:39.782Z"
+    },
+    {
+      "id": "045a0dfc-ecf1-460d-bee4-e4b43156ae29",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.075,
+      "timestamp": "2026-12-09T05:05:44.791Z"
+    },
+    {
+      "id": "44dd7721-ce35-41d0-b9a1-94666aaba9f7",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.032,
+      "timestamp": "2026-12-09T05:05:49.790Z"
+    },
+    {
+      "id": "62571865-c590-448c-96b3-d7020fae1062",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.205,
+      "timestamp": "2026-12-09T05:05:54.793Z"
+    },
+    {
+      "id": "192c994d-2c6f-4b2d-ba49-3c2f62f177c4",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.215,
+      "timestamp": "2026-12-09T05:05:59.785Z"
+    },
+    {
+      "id": "e8cc9452-d81d-4a17-8305-09d3981c48fc",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.018,
+      "timestamp": "2026-12-09T05:06:04.792Z"
+    },
+    {
+      "id": "05067b5b-e411-4052-9f7d-965ca006f7c8",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "returned_to_window",
+      "confidence": 0.9,
+      "timestamp": "2026-12-09T05:08:02.896Z"
+    },
+    {
+      "id": "a3429765-1491-4a21-bc6b-7ba1d3b885be",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "away_from_window",
+      "confidence": 0.72,
+      "timestamp": "2026-12-09T05:08:14.182Z"
+    },
+    {
+      "id": "dbb52414-8f27-4e7f-8c60-b097c26aa689",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "returned_to_window",
+      "confidence": 0.9,
+      "timestamp": "2026-12-09T05:09:03.709Z"
+    },
+    {
+      "id": "f7886fc1-bb89-4e53-a52c-088b41ef6c56",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "away_from_window",
+      "confidence": 0.72,
+      "timestamp": "2026-12-09T05:09:12.807Z"
+    },
+    {
+      "id": "33093a97-a437-42cd-9319-98cfd53f4f97",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "returned_to_window",
+      "confidence": 0.9,
+      "timestamp": "2026-12-09T05:15:36.833Z"
+    },
+    {
+      "id": "08f01755-95be-49f2-949d-447992c025cf",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "away_from_window",
+      "confidence": 0.72,
+      "timestamp": "2026-12-09T05:15:46.794Z"
+    },
+    {
+      "id": "2aab8d30-a1ec-48be-bd00-c2d0995c53c0",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "returned_to_window",
+      "confidence": 0.9,
+      "timestamp": "2026-12-09T05:39:54.938Z"
+    },
+    {
+      "id": "3e9a2439-40c0-4b33-bc77-4eb882d12c74",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "returned_to_window",
+      "confidence": 0.9,
+      "timestamp": "2026-12-09T05:41:23.527Z"
+    },
+    {
+      "id": "67b4b643-294c-4fee-8f83-747e7c7083b6",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "away_from_window",
+      "confidence": 0.72,
+      "timestamp": "2026-12-09T05:41:31.798Z"
+    },
+    {
+      "id": "e8ae1ce8-a07a-4276-ba6d-5eefd2d66ce8",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "returned_to_window",
+      "confidence": 0.9,
+      "timestamp": "2026-12-09T05:41:43.490Z"
+    },
+    {
+      "id": "683132f7-7196-4d38-aca2-639b8fd3e066",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "away_from_window",
+      "confidence": 0.72,
+      "timestamp": "2026-12-09T05:41:58.793Z"
+    },
+    {
+      "id": "8edde8e9-539d-4d98-8178-8dd3a5beef51",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "returned_to_window",
+      "confidence": 0.9,
+      "timestamp": "2026-12-09T06:12:25.445Z"
+    },
+    {
+      "id": "623427ac-9217-4d23-b20c-88176ead85eb",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "camera_presence",
+      "confidence": 0.82,
+      "timestamp": "2026-12-09T06:12:44.204Z"
+    },
+    {
+      "id": "f8809b7c-2b60-424e-9016-00c2f8ec3abe",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9539408087730408,
+      "timestamp": "2026-12-09T06:12:44.593Z"
+    },
+    {
+      "id": "7ffe6619-d2db-4fa1-9409-54a4cad43326",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9997627139091492,
+      "timestamp": "2026-12-09T06:12:44.606Z"
+    },
+    {
+      "id": "13d36730-d1b7-4877-9adb-93a2547113da",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9999386072158813,
+      "timestamp": "2026-12-09T06:12:59.966Z"
+    },
+    {
+      "id": "f8f6bfa0-623a-4e57-b0b4-9bbe81872cab",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "camera_presence",
+      "confidence": 0.82,
+      "timestamp": "2026-12-09T06:13:00.114Z"
+    },
+    {
+      "id": "c5372628-404d-444f-8b09-a9fbb6f33462",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9936327934265137,
+      "timestamp": "2026-12-09T06:13:00.184Z"
+    },
+    {
+      "id": "b8ab217f-9963-4749-a498-0c46a5881570",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.992172360420227,
+      "timestamp": "2026-12-09T06:13:02.033Z"
+    },
+    {
+      "id": "9656f1b2-7dc6-45f2-92a2-94ed735391ad",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0,
+      "timestamp": "2026-12-09T06:13:04.536Z"
+    },
+    {
+      "id": "d21f1f28-b0f9-466d-b088-4cc057aadc0c",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9919499158859253,
+      "timestamp": "2026-12-09T06:13:04.570Z"
+    },
+    {
+      "id": "8beb9ac1-c7ef-4e4f-acbb-a39d2c0007d1",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9929620623588562,
+      "timestamp": "2026-12-09T06:13:07.054Z"
+    },
+    {
+      "id": "e8549bb3-d2dd-4b7f-83ea-cfa6d8ad9b9b",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.181,
+      "timestamp": "2026-12-09T06:13:09.503Z"
+    },
+    {
+      "id": "05076e17-64b3-4c4c-a627-bb2ee4af3519",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "camera_presence",
+      "confidence": 0.82,
+      "timestamp": "2026-12-09T06:13:09.531Z"
+    },
+    {
+      "id": "bfd0100f-2d41-4c10-9359-eebbd11a6dc8",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9971820116043091,
+      "timestamp": "2026-12-09T06:13:09.553Z"
+    },
+    {
+      "id": "fbdae8e9-d209-40d1-96d3-a659bddc468f",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9946489930152893,
+      "timestamp": "2026-12-09T06:13:12.055Z"
+    },
+    {
+      "id": "8d70eb9f-6dbd-4987-bf03-b236b15ad832",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.051,
+      "timestamp": "2026-12-09T06:13:14.507Z"
+    },
+    {
+      "id": "60989997-31e9-42fb-a0cd-034e98d88b2c",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9960969090461731,
+      "timestamp": "2026-12-09T06:13:14.544Z"
+    },
+    {
+      "id": "3cb83388-a231-4df7-83f0-9b5ec5f59644",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.993767261505127,
+      "timestamp": "2026-12-09T06:13:17.043Z"
+    },
+    {
+      "id": "801ccc33-be9a-49bc-b180-75cb161f217b",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.044,
+      "timestamp": "2026-12-09T06:13:19.513Z"
+    },
+    {
+      "id": "79244ca7-669c-408c-9955-3aca562edbdb",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "camera_presence",
+      "confidence": 0.82,
+      "timestamp": "2026-12-09T06:13:19.527Z"
+    },
+    {
+      "id": "c5373d1e-0d60-4ed9-917b-5abdb113b8ab",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9983258843421936,
+      "timestamp": "2026-12-09T06:13:19.547Z"
+    },
+    {
+      "id": "b7b3e5e7-d368-49b4-a2c6-14518b5eb580",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9808214902877808,
+      "timestamp": "2026-12-09T06:13:22.044Z"
+    },
+    {
+      "id": "4ad923fd-d8cb-480f-91fa-c43192ecb272",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.12,
+      "timestamp": "2026-12-09T06:13:24.504Z"
+    },
+    {
+      "id": "9ab60a3a-ccc5-4b23-9500-1a2cd7fd1af8",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9898748397827148,
+      "timestamp": "2026-12-09T06:13:24.535Z"
+    },
+    {
+      "id": "fedd9f00-a6db-4eb9-a179-6e91a1f9998b",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9952371120452881,
+      "timestamp": "2026-12-09T06:13:27.043Z"
+    },
+    {
+      "id": "5acd4046-8113-459f-86bb-87f1bfbd0393",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.023,
+      "timestamp": "2026-12-09T06:13:29.505Z"
+    },
+    {
+      "id": "02bd2439-7127-4271-8c72-9b082044ea18",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.187,
+      "timestamp": "2026-12-09T06:13:34.504Z"
+    },
+    {
+      "id": "da7f1af2-2695-4e06-97ca-d0be6a7189dd",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.02,
+      "timestamp": "2026-12-09T06:13:39.503Z"
+    },
+    {
+      "id": "dd53d359-141c-4bf9-bdc7-f2c6cae8d483",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.031,
+      "timestamp": "2026-12-09T06:13:44.503Z"
+    },
+    {
+      "id": "dc7e6806-bce5-47f0-bfef-c3185c842e58",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.018,
+      "timestamp": "2026-12-09T06:13:49.504Z"
+    },
+    {
+      "id": "de3654a4-ca2a-4288-a461-da5232b62585",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.107,
+      "timestamp": "2026-12-09T06:13:54.504Z"
+    },
+    {
+      "id": "a1aabb59-52de-4663-a47d-183dddd97f11",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.094,
+      "timestamp": "2026-12-09T06:13:59.508Z"
+    },
+    {
+      "id": "a4ea28b4-e628-4aa9-8fd4-01528dba1b50",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.02,
+      "timestamp": "2026-12-09T06:14:04.504Z"
+    },
+    {
+      "id": "f1e1a07a-03f7-4c2a-a33a-abc217a18b8b",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.265,
+      "timestamp": "2026-12-09T06:14:10.283Z"
+    },
+    {
+      "id": "1c4b5abd-9784-44a9-9038-57fc2671215f",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.022,
+      "timestamp": "2026-12-09T06:14:15.288Z"
+    },
+    {
+      "id": "7be498db-09a6-49c5-b675-e0a88eac3912",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.046,
+      "timestamp": "2026-12-09T06:14:20.283Z"
+    },
+    {
+      "id": "6d92ca7b-7d53-4fc1-a72d-d462a6039ad3",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.016,
+      "timestamp": "2026-12-09T06:14:25.284Z"
+    },
+    {
+      "id": "34b320eb-bb1c-454b-a9e2-50825de595d1",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.1,
+      "timestamp": "2026-12-09T06:14:30.282Z"
+    },
+    {
+      "id": "76db3000-70dc-4fcd-be01-b4d172c316a2",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.204,
+      "timestamp": "2026-12-09T06:14:35.282Z"
+    },
+    {
+      "id": "638dd7f6-db16-4462-9222-64d520701b69",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9994683861732483,
+      "timestamp": "2026-12-09T06:24:03.663Z"
+    },
+    {
+      "id": "4e02911b-b730-4589-a49b-fc06e18f2383",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9974242448806763,
+      "timestamp": "2026-12-09T06:24:05.933Z"
+    },
+    {
+      "id": "fa77b194-e8f0-438c-98ee-ad6101fd73fd",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.998812198638916,
+      "timestamp": "2026-12-09T06:24:08.371Z"
+    },
+    {
+      "id": "7756cace-fd45-45d3-a1b5-790c6930179c",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0,
+      "timestamp": "2026-12-09T06:24:10.888Z"
+    },
+    {
+      "id": "ba40b2a3-a548-4079-a65e-de8bd63e3553",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "camera_presence",
+      "confidence": 0.82,
+      "timestamp": "2026-12-09T06:24:10.893Z"
+    },
+    {
+      "id": "8af48233-7d61-44a9-ba99-da2b2c4c9156",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.994623064994812,
+      "timestamp": "2026-12-09T06:24:10.928Z"
+    },
+    {
+      "id": "2f2cd30c-26f4-4d84-ae1b-7027637691d5",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9894803166389465,
+      "timestamp": "2026-12-09T06:24:13.379Z"
+    },
+    {
+      "id": "4bae6561-9510-4d50-91b2-59e6a3375307",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.16,
+      "timestamp": "2026-12-09T06:24:15.848Z"
+    },
+    {
+      "id": "3f314990-12be-4483-9370-65f6f329219f",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.9962347149848938,
+      "timestamp": "2026-12-09T06:24:15.896Z"
+    },
+    {
+      "id": "d7c95494-828e-405d-9e52-e80710f08185",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "camera_presence",
+      "confidence": 0.82,
+      "timestamp": "2026-12-09T06:36:46.236Z"
+    },
+    {
+      "id": "e7ad7503-dee4-42e6-b24b-dbd70d4371a3",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_not_detected",
+      "confidence": 0,
+      "timestamp": "2026-12-09T06:36:46.239Z"
+    },
+    {
+      "id": "4339695e-1ffe-4323-8872-d32cb38414e5",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "away_from_window",
+      "confidence": 0.72,
+      "timestamp": "2026-12-09T06:36:46.241Z"
+    },
+    {
+      "id": "07e6ff95-b27c-4374-b1e8-2d0fe1a29f0c",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_not_detected",
+      "confidence": 0,
+      "timestamp": "2026-12-09T06:36:46.243Z"
+    },
+    {
+      "id": "309045c0-dac5-4863-87a3-15d1f60582f0",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0,
+      "timestamp": "2026-12-09T06:36:46.246Z"
+    },
+    {
+      "id": "6651ffc2-83eb-4bc8-946e-f0150445f70f",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0.335,
+      "timestamp": "2026-12-09T06:36:46.249Z"
+    },
+    {
+      "id": "3bdb4be9-efb2-4266-97b9-f689f2f9cf34",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_presence",
+      "confidence": 0.7628516554832458,
+      "timestamp": "2026-12-09T06:36:46.252Z"
+    },
+    {
+      "id": "9e409942-86b8-4bb8-bf1e-c26a81962427",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0,
+      "timestamp": "2026-12-09T11:02:12.204Z"
+    },
+    {
+      "id": "0c0182bf-f100-4cc6-80dc-edf224707b30",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "camera_presence",
+      "confidence": 0.82,
+      "timestamp": "2026-12-09T13:17:32.022Z"
+    },
+    {
+      "id": "97762b97-d12b-4db3-ab88-3fdf3d61f2b2",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "face_not_detected",
+      "confidence": 0,
+      "timestamp": "2026-12-09T13:17:32.054Z"
+    },
+    {
+      "id": "13d6edcc-c86d-424a-9c3b-b4dfe40e4296",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "returned_to_window",
+      "confidence": 0.9,
+      "timestamp": "2026-12-09T13:17:32.215Z"
+    },
+    {
+      "id": "ca0558f3-1334-4e79-9817-52612de47702",
+      "ownerId": "local-development-user",
+      "sessionId": "d5e5fb07-777e-44dd-81d5-72dc295ed541",
+      "type": "background_noise_estimate",
+      "confidence": 0,
+      "timestamp": "2026-12-09T13:17:32.230Z"
+    }
+  ],
+  "authSessions": [],
+  "extractedDocuments": [],
+  "warningPreferences": [],
+  "tutorMessages": [
+    {
+      "id": "3cfd5ed3-b0d5-4cb5-bd70-ad35c2938b3d",
+      "ownerId": "local-development-user",
+      "role": "assistant",
+      "topic": "hi",
+      "content": "I could not find this topic in your uploaded documents, so I will not invent an answer. Upload a relevant source and ask again.",
+      "provider": "grounding_guard",
+      "citations": [],
+      "createdAt": "2026-12-09T05:03:30.887Z"
+    },
+    {
+      "id": "0ab28e42-4307-4cf8-9f7d-de3673e6ecd9",
+      "ownerId": "local-development-user",
+      "role": "assistant",
+      "topic": "what is ollama?",
+      "content": "I could not find this topic in your uploaded documents, so I will not invent an answer. Upload a relevant source and ask again.",
+      "provider": "grounding_guard",
+      "citations": [],
+      "createdAt": "2026-12-09T05:07:15.443Z"
+    },
+    {
+      "id": "ed2c0bae-7b1e-4a3f-9c34-d9799e6a47be",
+      "ownerId": "local-development-user",
+      "role": "assistant",
+      "topic": "what is ollama?",
+      "content": "I could not find this topic in your uploaded documents, so I will not invent an answer. Upload a relevant source and ask again.",
+      "provider": "grounding_guard",
+      "citations": [],
+      "createdAt": "2026-12-09T05:07:16.950Z"
+    },
+    {
+      "id": "531efc74-3a09-46bd-af5d-b37ef2af6c61",
+      "ownerId": "local-development-user",
+      "role": "assistant",
+      "topic": "what is ollama?",
+      "content": "I could not find this topic in your uploaded documents, so I will not invent an answer. Upload a relevant source and ask again.",
+      "provider": "grounding_guard",
+      "citations": [],
+      "createdAt": "2026-12-09T05:07:19.877Z"
+    }
+  ],
+  "warningEvents": [
+    {
+      "id": "79eeeba0-06bc-47e1-8d77-63db0bcae12b",
+      "ownerId": "local-development-user",
+      "level": 1,
+      "message": "No face detected — are you still at your desk?",
+      "timestamp": "2026-12-08T16:27:24.575Z"
+    },
+    {
+      "id": "cb94940f-0f32-47b9-b008-85f971f22a96",
+      "ownerId": "local-development-user",
+      "level": 1,
+      "message": "Your study window is in the background.",
+      "timestamp": "2026-12-08T16:27:44.462Z"
+    },
+    {
+      "id": "ca365288-cd5d-4c16-b48a-11ef2e704392",
+      "ownerId": "local-development-user",
+      "level": 1,
+      "message": "No face detected — are you still at your desk?",
+      "timestamp": "2026-12-08T16:28:26.807Z"
+    },
+    {
+      "id": "052c7634-f573-485e-8d0a-27f3f08c21b9",
+      "ownerId": "local-development-user",
+      "level": 1,
+      "message": "Your study window is in the background.",
+      "timestamp": "2026-12-08T16:30:40.636Z"
+    },
+    {
+      "id": "aafc535d-3009-4219-9d4a-3738ad6c4445",
+      "ownerId": "local-development-user",
+      "level": 1,
+      "message": "Your study window is in the background.",
+      "timestamp": "2026-12-08T16:31:21.387Z"
+    },
+    {
+      "id": "55ff7912-00f9-478b-9cba-b82b4b9f3eca",
+      "ownerId": "local-development-user",
+      "level": 1,
+      "message": "Your study window is in the background.",
+      "timestamp": "2026-12-08T16:31:37.362Z"
+    },
+    {
+      "id": "d7108f94-783e-4263-bf61-1c9e129ea20f",
+      "ownerId": "local-development-user",
+      "level": 2,
+      "message": "couch detected (71% confidence).",
+      "timestamp": "2026-12-08T16:31:59.660Z"
+    },
+    {
+      "id": "e1278db7-3092-47f5-b932-befafefb3cd8",
+      "ownerId": "local-development-user",
+      "level": 1,
+      "message": "Your study window is in the background.",
+      "timestamp": "2026-12-08T16:32:17.783Z"
+    },
+    {
+      "id": "6fbd6309-d191-4864-a105-0f96f5a20025",
+      "ownerId": "local-development-user",
+      "level": 1,
+      "message": "No face detected — are you still at your desk?",
+      "timestamp": "2026-12-09T05:04:07.290Z"
+    },
+    {
+      "id": "7c943037-5726-4d0f-856e-ad25d38166ab",
+      "ownerId": "local-development-user",
+      "level": 1,
+      "message": "Your study window is in the background.",
+      "timestamp": "2026-12-09T05:06:08.168Z"
+    },
+    {
+      "id": "1d028bae-a02a-40b0-88a8-90b5b9c87365",
+      "ownerId": "local-development-user",
+      "level": 1,
+      "message": "Your study window is in the background.",
+      "timestamp": "2026-12-09T05:07:58.222Z"
+    },
+    {
+      "id": "728bd78d-7000-4af1-944f-04d7656000c7",
+      "ownerId": "local-development-user",
+      "level": 2,
+      "message": "Your session is still running. Take a mindful break if needed.",
+      "timestamp": "2026-12-09T05:08:13.799Z"
+    },
+    {
+      "id": "9f1dd5b7-8c39-49f5-b8b2-c88183a12997",
+      "ownerId": "local-development-user",
+      "level": 1,
+      "message": "Your study window is in the background.",
+      "timestamp": "2026-12-09T05:09:05.514Z"
+    },
+    {
+      "id": "bc9e8e45-24aa-4103-9dc9-fec63cd361fb",
+      "ownerId": "local-development-user",
+      "level": 1,
+      "message": "Your study window is in the background.",
+      "timestamp": "2026-12-09T05:15:39.135Z"
+    },
+    {
+      "id": "fb21bd72-b628-46a6-bff0-2f97ca93764c",
+      "ownerId": "local-development-user",
+      "level": 1,
+      "message": "Your study window is in the background.",
+      "timestamp": "2026-12-09T05:41:17.732Z"
+    },
+    {
+      "id": "1245e4a8-3a79-4a54-9994-c46a0127730f",
+      "ownerId": "local-development-user",
+      "level": 1,
+      "message": "Your study window is in the background.",
+      "timestamp": "2026-12-09T05:41:51.566Z"
+    },
+    {
+      "id": "a221f7c3-15d8-4a6d-8cff-0ea86a1b1ebc",
+      "ownerId": "local-development-user",
+      "level": 1,
+      "message": "Your study window is in the background.",
+      "timestamp": "2026-12-09T06:14:40.168Z"
+    },
+    {
+      "id": "6f53ad9b-54ea-493a-81e0-3d64d003f575",
+      "ownerId": "local-development-user",
+      "level": 1,
+      "message": "Your study window is in the background.",
+      "timestamp": "2026-12-09T06:24:19.178Z"
+    },
+    {
+      "id": "14039bcf-f9a5-4165-bfa3-3cd156aadd0b",
+      "ownerId": "local-development-user",
+      "level": 2,
+      "message": "Your session is still running. Take a mindful break if needed.",
+      "timestamp": "2026-12-09T06:36:46.233Z"
+    }
+  ],
+  "environmentPreferences": []
+}
